@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime data and generated macOS application bundle
+highscore.json
+Tetris.app/
